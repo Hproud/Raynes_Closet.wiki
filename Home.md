@@ -2,7 +2,8 @@
 
 ## Database Schema Design
 
-![Screenshot 2024-04-04 152952](https://github.com/Hproud/Raynes_Closet/assets/123433054/5090ca7d-3dc7-4a54-b762-260c16c558c2)
+
+![Screenshot 2024-04-04 193213](https://github.com/Hproud/Raynes_Closet/assets/123433054/5948ff22-8a30-4e8f-959f-53b289f54d2b)
 
 
 
