@@ -484,6 +484,7 @@ Delete a product
      {
       "id" : 1,
       "userId": 1,
+      "itemId : 1,
       "review" : "This is my review for this product",
       "stars" : 3.0
      }
@@ -526,6 +527,7 @@ Delete a product
       {
         "id": 2,
         "user_id": 2,
+        "itemId": 1,
         "review" : "this is a great product",
         "stars": 4.5
       }
@@ -572,6 +574,7 @@ Edit existing review
       {
         "id": 2,
         "user_id": 2,
+        "itemId": 1,
         "review" : "this is a great product",
         "stars": 4.4
       }
@@ -616,6 +619,7 @@ Get all the current users reviews
       {
         "id": 2,
         "user_id": 2,
+        "itemId": 1,
         "review" : "this is a great product",
         "stars": 4.5
       }
